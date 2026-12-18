@@ -5,6 +5,7 @@ import react from '@vitejs/plugin-react';
 // browser sees a single origin (no CORS setup needed locally).
 export default defineConfig({
   plugins: [react()],
+  base: '/JobTrack-MERN/'
   server: {
     port: 5173,
     proxy: { '/api': 'http://localhost:5000' },
